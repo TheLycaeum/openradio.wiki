@@ -1,6 +1,10 @@
 Welcome to the openradio wiki!
 
-Requirements:
+This is a project on developing a web integrated software for running a radio station, being done by Anto Jose, Alen Thomas and Afzal Shahul Hameed as part of a Mentoring Program for junior programmers they're currently undergoing under Mr. Noufal Ibrahim at his institute the Lycaeum (http://thelycaeum.in/).
+
+The language is Python and is being developed with the help of the Django framework. 
+
+Below are the initial requirements gathered:
 
 1. Join (as a station).
 
