@@ -1,6 +1,6 @@
 Welcome to the openradio wiki!
 
-This is a project on developing a web integrated software for running a radio station, being done by Anto Jose, Alen Thomas and Afzal Shahul Hameed as part of a Mentoring Program for junior programmers they're currently undergoing under Mr. Noufal Ibrahim at his institute the Lycaeum (http://thelycaeum.in/).
+This is a project on developing a web integrated software for running a radio station, being done by Anto Jose, Alen Thomas and Afzal Shahul Hameed as part of a Mentoring Program for junior programmers conducted by Mr. Noufal Ibrahim at his institute The Lycaeum (http://thelycaeum.in/).
 
 The language is Python and is being developed with the help of the Django framework. 
 
