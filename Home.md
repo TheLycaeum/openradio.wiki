@@ -27,7 +27,7 @@ For Future Implementation:
 
 2. Playlists will be created under programs being allocated to different instances of broadcasts.
 
-3. The option of creating and broadcasting playlists will not be removed. It will stay.
+3. The option of creating and broadcasting playlists independently will not be removed. It will stay.
 
 If need arrives:
 
