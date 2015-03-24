@@ -2,7 +2,7 @@ Station - A radio station that an end-user will sign up to the the software as.
 
 Audio clips - Audio clips that can be added in various categories.
 
-Categories - Various categories that audio clips can be added to. Eg; songs, ads, signature clips for a station, etc.. Every category will have a different kind of metadata. For eg; songs will have film/album, singer, writer, distributor etc.. The kinds of categories and set of metadata are editable by different users as per their needs.
+Categories - Various categories that audio clips can be added to.
 
 Playlists - An arrangement of audio clips in a specific sequence. A single clip can appear multiple times. Every appearance need to be defined if in full/partial. Can define a starting point and an end point.
 
