@@ -9,8 +9,7 @@ Below are the initial requirements gathered, from the angle of an end-user using
 1. Join (as a station).
 
 2. Add audio clips (only from the disk and only in mp3 format for now)
-  - In various categories with specific set of metadata associated.
-  - Option to add a new category/ disable the default ones. Option to specify the metadata that should be associated to the new ones/ cut out the existing ones. 
+  - with a category defined. 
 
 3. Create playlists with the added clips
   - In a specific order.
