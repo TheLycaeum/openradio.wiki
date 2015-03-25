@@ -10,7 +10,7 @@ It includes,
 The Manager API provides Channels.
 
 ####Loader Module
-The Loader module has the responsibility of loading files from different locations in various formats, although in the current phase we use only mp3 format and load these from local disks only. This is done to make it extensible and keep the API simple.
+The Loader module has the responsibility of loading files from different locations in various formats, although in the current phase we use only mp3 format and load these from local disks only. We have kept this a separate module with the future scaling in mind and also to keep the API simple.
 The functions include
 *  load() to load files.
 
