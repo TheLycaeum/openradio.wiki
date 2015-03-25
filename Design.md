@@ -3,9 +3,9 @@ In this we specify the design of the OpenRadio with the different modules and th
 
 ####Manager module
 The manager module has the responsibility of Station and Channel creation and its operations
-The functions include 
-*  create() operations on Stations and Channels 
-*  delete() operations on Stations and Channels.
+It includes, 
+*  Class Station with a create() and a delete()
+*  Class Channel with a create() and a delete()
 
 The Manager API provides Channels.
 
@@ -23,11 +23,11 @@ The functions include
   *  categorize() to categorize the files.
   *  search() to search through files for artist, title, year etc.
   *  crop() to crop the mp3 with desired starting and ending duration.
-  *  Playlist class with 
-    +       create() to create a playlist
-    +        edit() to edit a playlist 
-    +       delete() to delete a playlist
-    +       playback() to verify and check the playlist
+  *  Playlist class with
+    +    create() to create a playlist 
+    +    playback() to playback a playlist
+    +    edit() to edit a playlist
+    +    delete() to delete a playlist
 
 The Player API provides the Playlist.
 
