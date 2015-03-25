@@ -19,7 +19,7 @@ The Loader API provides mp3 along with its encoded metadata and also returns a c
 ####Player Module
 The Player Module does all the major operations. It has the responsibility of categorising, searching, playlist creation, crop.
 The functions include 
-  *  get() to get the metadata of the files.
+  *  get() to get files.
   *  categorize() to categorize the files.
   *  search() to search through files for artist, title, year etc.
   *  crop() to crop the mp3 with desired starting and ending duration.
