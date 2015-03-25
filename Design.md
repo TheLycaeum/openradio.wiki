@@ -1,7 +1,7 @@
 In this we specify the design of the OpenRadio with the different modules and the API relation among the modules. In the primary design we keep 4 different modules with each sharing an API between them and having a set responsibility
 
 
-##Manager module
+####Manager module
 The manager module has the responsibility of Station and Channel creation and its operations
 The functions include 
 *  create() operations on Stations and Channels 
@@ -9,14 +9,14 @@ The functions include
 
 The Manager API provides Channels.
 
-##Loader Module
+####Loader Module
 The Loader module has the responsibility of loading files from different locations in various formats, although in the current phase we use only mp3 format and load these from local disks only. This is done to make it extensible and keep the API simple.
 The functions include
 *  load() to load files.
 
 The Loader API provides mp3 along with its encoded metadata and also returns a custom "categorize_metadata" used to categorize the various audio files( eg. ads, signature tracks, songs etc..)
 
-##Player Module
+####Player Module
 The Player Module does all the major operations. It has the responsibility of categorising, searching, playlist creation, crop.
 The functions include 
   *  get() to get the metadata of the files.
@@ -31,7 +31,7 @@ The functions include
 
 The Player API provides the Playlist.
 
-##Scheduler Module
+####Scheduler Module
 The Scheduler Module has the responsibility of scheduling and broadcasting the playlist.
 The functions include
 *  schedule() to schedule playlist it to a specific time 
