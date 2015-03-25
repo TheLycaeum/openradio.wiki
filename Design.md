@@ -22,7 +22,7 @@ The functions include
   *  get() to get files.
   *  categorize() to categorize the files.
   *  search() to search through files for artist, title, year etc.
-  *  crop() to crop the mp3 with desired starting and ending duration.
+  *  crop() to crop the mp3 with desired starting and ending points. 
   *  Playlist class with
     +    create() to create a playlist 
     +    playback() to playback a playlist
