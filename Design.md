@@ -31,8 +31,9 @@ The functions include
 
 The Player API provides the Playlist.
 
-####Scheduler Module
-The Scheduler Module has the responsibility of scheduling and broadcasting the playlist.
+####Broadcast Module
+The Broadcast Module has the responsibility of scheduling and broadcasting the playlist.
 The functions include
-*  schedule() to schedule playlist it to a specific time 
-*  broadcast() to broadcast the scheduled playlist to a specific device or play in the browser.
+*  now() to broadcast right away
+*  schedule() to schedule broadcast to a specific time
+*  cancel() to cancel a scheduled broadcast
