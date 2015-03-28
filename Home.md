@@ -8,26 +8,18 @@ Below are the initial requirements gathered, from the angle of an end-user using
 
 1. Join (as a station).
 
-2. Add audio clips (only from the disk and only in mp3 format for now)
+2. Create channel/s
+
+Under a channel,
+
+1. Add audio clips (only from the disk and only in mp3 format for now)
   - with a category defined. 
 
-3. Create playlists with the added clips
+2. Create playlists with the added clips
   - In a specific order.
   - Single clip can appear multiple times.
   - Option to add a clip partially by specifying the start part and end part, a specification each for every single slot.
 
-4. Option to playback and edit a created program
+3. Option to playback and edit a created program
 
-5. Broadcast a program/schedule it for a later time.
-
-For Future Implementation:
-
-1. Programs that can be scheduled for specific day/days of a week at specific time/times.
-
-2. Playlists will be created under programs being allocated to different instances of broadcasts.
-
-3. The option of creating and broadcasting playlists independently will not be removed. It will stay.
-
-If need arrives:
-
-1. Option to have multiple channels under a station.
+4. Broadcast a program/schedule it for a later time.
