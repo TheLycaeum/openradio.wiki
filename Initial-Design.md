@@ -15,7 +15,13 @@
 ** Manager layer
 *** Responsibility
     - Creates and deletes stations/channels.
+    - Handle users
 *** Public API
+    - class : User
+      - Attributes
+        - Name -> string
+        - Age -> integer
+        - Email -> email
     - class : Station
       - Attributes
         - Name -> string
