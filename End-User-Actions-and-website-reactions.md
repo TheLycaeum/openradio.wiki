@@ -2,7 +2,7 @@ This is a portrait of the different actions an end-user can undertake from his b
 
 1. Enters the website address
    Reaction: Displays homepage
-   Contents: Website details
+   Page Contents: Website details
              Space to fill in user credentials and option to sign in
              Option to sign-up
              Option to view all the registered stations
