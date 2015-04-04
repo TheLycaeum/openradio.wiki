@@ -22,6 +22,10 @@
         - Name -> string
         - Age -> integer
         - Email -> email
+        - User Name -> string
+        - Password -> string
+        - Logged in -> Boolean
+        - Keep logged in -> Boolean
     - class : Station
       - Attributes
         - Name -> string
