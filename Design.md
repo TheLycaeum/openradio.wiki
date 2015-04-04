@@ -20,7 +20,6 @@
     - class : User
       - Attributes
         - Name -> string
-        - Age -> integer
         - Email -> email
         - User Name -> string
         - Password -> string
