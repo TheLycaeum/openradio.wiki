@@ -3,9 +3,9 @@ This is a portrait of the different actions an end-user can undertake from his b
 1. Enters the website address//
    Reaction: Displays homepage//
    Page Contents: Website details
-             Space to fill in user credentials and option to sign in
-             Option to sign-up
-             Option to view all the registered stations
+             Link to sign in
+             Link to sign-up
+             Link to list of all the registered stations
 
 2. Does improper sign-in//
    Reaction: Gives appropriate message/s
