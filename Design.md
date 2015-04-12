@@ -39,8 +39,8 @@
       - Attributes
         - name -> string
         - freq -> string 
-        - owner -> User
         - station -> Station
+        - operator -> User
         - playlists -> list of Playlists
     - class : Scheduler
       - Plays a given playlist on a given outputchannel at a given
