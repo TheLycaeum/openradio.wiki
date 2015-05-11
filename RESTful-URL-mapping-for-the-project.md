@@ -5,7 +5,7 @@ Unsuccessful ones to be dealt with pop-up messages.
 The common one to contain options to sign-in and links to sign up and view all the registered stations in addition to website details.
 The user specific one to mainly contain links to station/channel creation, links to all stations/channels under him.
 
-openradio.com/user/
+openradio.com/user/                                                                                                                                                                                             
 On GET, a page to register as a user.
 On POST, successful registration,take the user to user-specific homepage. 
 
