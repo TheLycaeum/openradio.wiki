@@ -1,7 +1,7 @@
 openradio.com/                         
 On GET, a common homepage if no user logged in else user-specific homepage.
 On POST (successful sign-in/signup), the user-specific page.
-Unsuccessful ones to be dealt with pop-ups.
+Unsuccessful ones to be dealt with pop-up messages.
 The common one to contain options to sign-in/signup and link to view all the registered stations in addition to website details.
 The user specific one to mainly contain links to station/channel creation, links to all stations/channels under him.
 
