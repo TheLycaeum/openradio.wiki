@@ -1,3 +1,9 @@
+http://openradio.org/
+  - GET - Homepage
+
+http://openradio.org/users/
+  - GET - Register a new user
+
 http://openradio.org/users/identifier
   - GET - User information
   - POST - Update user information
