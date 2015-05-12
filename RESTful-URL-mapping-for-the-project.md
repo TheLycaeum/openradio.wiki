@@ -1,44 +1,48 @@
-openradio.com/                         
-On GET, homepage.
-To contain options to sign-in and links to sign up and view all the registered stations in addition to website details.
+http://or.org/users/identifier
+  - GET - User information
+  - POST - Update user information
 
-openradio.com/user/                                                                                                                                                                                             
-On GET, a page to register as a user.                                                                  
+http://or.org/stations/
+  - GET - List of all stations
+  - POST - Create a new station
 
-openradio.com/user/pk/                                                                                                                                                                                             
-On GET, if signed in, user's home page.
+http://or.org/stations/identifier
+  - GET - Information about a station (including lists of channels etc.)
+  - POST - Update the station (edit)
 
-openradio.com/stations/                
-View all the registered stations with a GET.
+http://or.org/channels/
+  - GET - List of channels (including clips on the channel)
+  - POST - Add a new channel
 
-openradio.com/station/                 
-Page to create station under a user on GET.
+http://or.org/channels/identifier
+  - GET - Information about a channel (list of clips, schedule etc.)
+  - POST - Update the channel (edit)
 
-openradio.com/station/pk/            
-View on GET, update/edit functions on PUT.
+http://or.org/clips/
+  - GET - List of clips in the system
+  - POST - Add a new clip
 
-openradio.com/channel/                 
-Page to create channel under a station on GET.
+http://or.org/clips/identifier
+  - GET - Get information about a clip
+  - POST - Update the clip (change duration etc.)
 
-openradio.com/channel/pk/            
-View on GET, update/edit functions on PUT.
-A channel's page to contain 2 links, one to view added clips and the other to view created playlists.
+http://or.org/playlists/
+  - GET - List of all playlists
+  - POST - Add a new playlist
 
-openradio.com/channel/clips/           
-All added clips under a channel listed as links.               
+http://or.org/playlists/identifier
+  - GET - Get information about a playlist
+  - POST - Edit the playlist
 
-openradio.com/channel/playlists/       
-All created playlists under a channel listed as links.
+These are the main URLs. There will be a few smaller URLs which will come up during work
+(e.g. http://openradio.org/logout to logout) which is okay. We'll worry
+about those when they come up.
 
-openradio.com/clip/                    
-Page to add a clip to a channel on GET.
+We can also use query strings to narrow things if we need. For example,
+if we want all playlists for a station say, air_kozhikode, we can use
 
-openradio.com/clip/pk/               
-View on GET, update/edit functions on PUT.
+http://or.org/playlists?station=air_kozhikode
 
-openradio.com/playlist/                
-Page to create a playlist under a channel on GET.
-
-openradio.com/playlist/pk/           
-View on GET, update/edit functions on PUT.
-The broadcast_right_away/schedule_to_a_later_time option will be part of addition, can change the scheduled time/ choose to broadcast right away as an update function.
+The basic idea is that /playlists returns playlists on GET. Query
+strings[1] (the stuff that comes after the ?) can be used to narrow
+the search etc.
