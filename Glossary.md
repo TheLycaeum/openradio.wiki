@@ -13,7 +13,7 @@ Audio files to be used in the radio.
 
 #####Cuts
 
-Audio files altered with specific start point and end point, to be used to add to playlists. 
+Audio files defined specific start point and end point, to be added to playlists. 
 
 #####Tags
 
@@ -21,7 +21,7 @@ Different tags that audio clips are to be associated eg: songs, ads, signature t
 
 #####Playlists
 
-An arrangement of audio clips in a specific sequence. A single clip can appear multiple times.Can have custom starting point and ending point.
+An arrangement of cuts in a specific sequence. A single cut can appear multiple times.
 
 #####Broadcast
 
