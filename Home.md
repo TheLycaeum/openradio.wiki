@@ -6,20 +6,20 @@ The language is Python and is being developed with the help of the Django framew
 
 Below are the initial requirements gathered, from the angle of an end-user using the software online:
 
-1. Join (as a station).
+1. Join.
 
-2. Create channel/s
+2. Create Station/s
 
-Under a channel,
+3. Create channel/s
 
-1. Add audio clips (only from the disk and only in mp3 format for now)
-  - with a category defined. 
+4. Add audio files (only from the disk and only in mp3 format for now)
+  - with tags defined. 
 
-2. Create playlists with the added clips
+5. Create playlists with the added audio files
   - In a specific order.
-  - Single clip can appear multiple times.
-  - Option to add a clip partially by specifying the start part and end part, a specification each for every single slot.
+  - Single file can appear multiple times.
+  - Option to add a file partially by specifying the start part and end part, a specification each for every single slot.
 
-3. Option to playback and edit a created program
+6. Option to playback and edit a created program
 
-4. Broadcast a program/schedule it for a later time.
+7. Broadcast a program/schedule it for a later time.
