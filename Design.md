@@ -8,7 +8,7 @@
   - Location - Is somewhere where we can hear the audio. This could be
     the speakers of the local laptop or maybe an actual thing to which
     we can broadcast.
-  - Cut - A Clip with extra information on when to start from and when
+  - Cut - An audio file with extra information on when to start from and when
           to terminate. This is what can get added into a Playlist.
           
 * Design layers
@@ -53,11 +53,11 @@
          s.cancel(sched_id)
 ** Loader
 *** Responsibility
-    - Reads data from any 'Source' and converts it into a 'Clip' which
+    - Reads data from any 'Source' and converts it into an audio file which
       the rest of the program can use.
     - Abstract away the source of the clip and the format of the clip.
 *** Public API
-    - class : Clip
+    - class : AudioFiles
       - Take a Source as input and provide an API that the player can
         use.
       - Attributes
@@ -69,7 +69,7 @@
         - add_tag(string) -> None
         - remove_tag(string) -> None
     - class : Source
-      - Take a location as input and provide an API that the Clip can
+      - Take a location as input and provide an API that the audio can
         use. Is not aware of the format of the data. 
       - Attributes
         - location - Depends on type of source (e.g. for Files, it
@@ -80,7 +80,7 @@
 *** Responsibility
     - Create and delete Playlists
     - Adds, removes and sequences cuts in a Playlist
-    - Do simple edits (cropping etc.) on Clips to create Cuts.
+    - Do simple edits (cropping etc.) on audio files to create Cuts.
 *** Public API
     - class : Playlist
       - Hold a sequence of cuts, allow editing the sequence and play
@@ -103,14 +103,14 @@
       - Joins between a Clip and a playlist. This is a part of the
         clip at a specific index in a specific playlist.
         - Attributes
-          - clip -> Clip
+          - audio_file -> AudioFile
           - start -> time
           - end -> time
           - playlist -> Playlist
         - methods
           - play(OutputChannel) - Plays the cut
     - class : Editor
-      - Convert clips into cuts
+      - Convert audio files into cuts
       - Allow simple edits like (for now) cropping.
       - Attributes
         - None
@@ -128,10 +128,3 @@
         - play(OutputChannel) - Plays the object on the given output channel.
     - class : OutputChannel
       TODO
-
-
-
-
-
-    
-
