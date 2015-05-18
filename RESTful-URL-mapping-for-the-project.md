@@ -24,11 +24,11 @@ http://openradio.org/channel/identifier
   - GET - Information about a channel (list of clips, schedule etc.)
   - POST - Update the channel (edit)
 
-http://openradio.org/clips/
+http://openradio.org/audios/
   - GET - List of clips in the system
   - POST - Add a new clip
 
-http://openradio.org/clip/identifier
+http://openradio.org/audio/identifier
   - GET - Get information about a clip
   - POST - Update the clip (change duration etc.)
 
