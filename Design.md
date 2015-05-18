@@ -63,6 +63,7 @@
       - Attributes
         - source -> Source
         - tags -> list of strings  (user added tags. Not source metadata)
+        - uploader -> User
       - methods
         - play(OutputChannel) : Plays the clip on the given OutputChannel
         - get_source_metadata() -> dictionary of metadata
